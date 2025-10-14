@@ -21,7 +21,7 @@ public class TransactionItemProcessor  implements ItemProcessor<String, Transact
         Type type = Type.valueOf(split[3]);
       transaction.setAmount(Double.parseDouble(split[4]));
       transaction.setType(type);
-      logger.info("Transaction item processed: " +split+"-------->" + transaction);
+      logger.info("Transaction item processed: " +split+"--------->" + transaction);
       return transaction;
     }
 }
